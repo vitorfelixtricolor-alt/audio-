@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+sounddevice = "*"
+scipy = "*"
+numpy = "*"
+speechrecognition = "*"
+googletrans = "==4.0.0-rc1"
+legacy-cgi = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.14"
+python_full_version = "3.14.5"
